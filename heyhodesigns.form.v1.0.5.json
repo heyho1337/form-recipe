@@ -1,0 +1,13 @@
+{
+    "manifests": {
+        "heyhodesigns/form": {
+            "manifest": {
+                "copy-from-package": {
+                    "src/": "src/",
+                    "templates/@form/": "templates/bundles/heyhodesigns/form/"
+                }
+            },
+            "ref": "e4eabf5aed72e24fca72e12614554081548c5d3f"
+        }
+    }
+}
